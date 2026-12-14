@@ -1,0 +1,1459 @@
+{
+  "schema_version": 1,
+  "interpretation": "Declared metadata and retained license texts; no legal or provider-authorization attestation. Go inventory covers modules selected by the Linux AMD64 agent dependency graph; binary SBOM reports actual linked modules. Multiple Maven licenses are retained as declared; no automatic license choice is made.",
+  "components": [
+    {
+      "group": "com.fasterxml.jackson.core",
+      "name": "jackson-annotations",
+      "version": "2.21",
+      "file": "jackson-annotations-2.21.jar",
+      "sha256": "53ca085f4a150f703f49e1aabd935bd03b43e1ea3d55d135438292af22cef56b",
+      "ecosystem": "Maven",
+      "identity": "com.fasterxml.jackson.core:jackson-annotations:2.21",
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.21",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdx": "Apache-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.21/jackson-annotations-2.21.pom",
+      "metadata_sha256": "71cac5392151e2a528cc9a09179f0a334179f05c52f8e596cf58ddf12bb27f2b",
+      "notice_files": [
+        "licenses/maven/com.fasterxml.jackson.core__jackson-annotations__2.21/META-INF_LICENSE",
+        "licenses/maven/com.fasterxml.jackson.core__jackson-annotations__2.21/META-INF_NOTICE"
+      ]
+    },
+    {
+      "group": "com.fasterxml.jackson.core",
+      "name": "jackson-core",
+      "version": "2.21.7",
+      "file": "jackson-core-2.21.7.jar",
+      "sha256": "8c5623b98f32d5f7e1287ff61ed50e08ab7b11381e991fff89327faabba42261",
+      "ecosystem": "Maven",
+      "identity": "com.fasterxml.jackson.core:jackson-core:2.21.7",
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.21.7",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdx": "Apache-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.21.7/jackson-core-2.21.7.pom",
+      "metadata_sha256": "70233c57a076fadb2f3af1ca25647dc65116d8c135df6c3cb79c95a2560eafce",
+      "notice_files": [
+        "licenses/maven/com.fasterxml.jackson.core__jackson-core__2.21.7/META-INF_LICENSE",
+        "licenses/maven/com.fasterxml.jackson.core__jackson-core__2.21.7/META-INF_NOTICE"
+      ]
+    },
+    {
+      "group": "com.fasterxml.jackson.core",
+      "name": "jackson-databind",
+      "version": "2.21.7",
+      "file": "jackson-databind-2.21.7.jar",
+      "sha256": "1290c2795e93e8a6861a6c4d9ff0d844d32f5ea178362cb2721edf5561e828b1",
+      "ecosystem": "Maven",
+      "identity": "com.fasterxml.jackson.core:jackson-databind:2.21.7",
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.21.7",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdx": "Apache-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.21.7/jackson-databind-2.21.7.pom",
+      "metadata_sha256": "3191130a3cb7be2f1f05d4e68765e23a1880db719a23ee368a14a8b0477f7bb5",
+      "notice_files": [
+        "licenses/maven/com.fasterxml.jackson.core__jackson-databind__2.21.7/META-INF_LICENSE",
+        "licenses/maven/com.fasterxml.jackson.core__jackson-databind__2.21.7/META-INF_NOTICE"
+      ]
+    },
+    {
+      "group": "com.fasterxml.jackson.datatype",
+      "name": "jackson-datatype-jsr310",
+      "version": "2.21.7",
+      "file": "jackson-datatype-jsr310-2.21.7.jar",
+      "sha256": "5989b937f0aa5b6407e7a061077c9bfcac0590dc0a32e54b2fac6a3e2d49e812",
+      "ecosystem": "Maven",
+      "identity": "com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.21.7",
+      "purl": "pkg:maven/com.fasterxml.jackson.datatype/jackson-datatype-jsr310@2.21.7",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdx": "Apache-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.21.7/jackson-datatype-jsr310-2.21.7.pom",
+      "metadata_sha256": "c67c68e85e0f1b5583d98d011f6bc542632451157f45746c0f16603ebece50e0",
+      "notice_files": [
+        "licenses/maven/com.fasterxml.jackson.datatype__jackson-datatype-jsr310__2.21.7/META-INF_LICENSE",
+        "licenses/maven/com.fasterxml.jackson.datatype__jackson-datatype-jsr310__2.21.7/META-INF_NOTICE"
+      ]
+    },
+    {
+      "group": "com.fasterxml.jackson.module",
+      "name": "jackson-module-jaxb-annotations",
+      "version": "2.21.7",
+      "file": "jackson-module-jaxb-annotations-2.21.7.jar",
+      "sha256": "a74597f82779d79e89ad9b3fdce3558607301537e624e4db13f64925186ac0c5",
+      "ecosystem": "Maven",
+      "identity": "com.fasterxml.jackson.module:jackson-module-jaxb-annotations:2.21.7",
+      "purl": "pkg:maven/com.fasterxml.jackson.module/jackson-module-jaxb-annotations@2.21.7",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdx": "Apache-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.21.7/jackson-module-jaxb-annotations-2.21.7.pom",
+      "metadata_sha256": "118806d0c68ca72e62bef31a1cb1b9453bebb702da3c1406927e53cb6b1c3c42",
+      "notice_files": [
+        "licenses/maven/com.fasterxml.jackson.module__jackson-module-jaxb-annotations__2.21.7/META-INF_LICENSE",
+        "licenses/maven/com.fasterxml.jackson.module__jackson-module-jaxb-annotations__2.21.7/META-INF_NOTICE"
+      ]
+    },
+    {
+      "group": "com.oracle.oci.sdk",
+      "name": "oci-java-sdk-batch",
+      "version": "3.94.2",
+      "file": "oci-java-sdk-batch-3.94.2.jar",
+      "sha256": "c8a2b5a78effff689cde58e268b8771adf478b18ec3acf559e57d4db88c9b1f5",
+      "ecosystem": "Maven",
+      "identity": "com.oracle.oci.sdk:oci-java-sdk-batch:3.94.2",
+      "purl": "pkg:maven/com.oracle.oci.sdk/oci-java-sdk-batch@3.94.2",
+      "licenses": [
+        {
+          "name": "The Universal Permissive License (UPL), Version 1.0",
+          "url": "http://www.oracle.com/technetwork/licenses/upl-license-2927578.html",
+          "spdx": "UPL-1.0"
+        },
+        {
+          "name": "Apache License 2.0",
+          "url": "http://apache.org/licenses/LICENSE-2.0.html",
+          "spdx": "Apache-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/com/oracle/oci/sdk/oci-java-sdk-batch/3.94.2/oci-java-sdk-batch-3.94.2.pom",
+      "metadata_sha256": "a28393eac4a29b8556216963db55b9018c73ccd38542f2de66a5219c5642a333",
+      "notice_files": [
+        "licenses/maven/com.oracle.oci.sdk__oci-java-sdk-batch__3.94.2/LICENSE.txt",
+        "licenses/maven/com.oracle.oci.sdk__oci-java-sdk-batch__3.94.2/NOTICE.txt"
+      ]
+    },
+    {
+      "group": "com.oracle.oci.sdk",
+      "name": "oci-java-sdk-circuitbreaker",
+      "version": "3.94.2",
+      "file": "oci-java-sdk-circuitbreaker-3.94.2.jar",
+      "sha256": "f714eceb6afafdb6b4cf932f0d064b2d0e736728d32001a45d13b5eaa7abc072",
+      "ecosystem": "Maven",
+      "identity": "com.oracle.oci.sdk:oci-java-sdk-circuitbreaker:3.94.2",
+      "purl": "pkg:maven/com.oracle.oci.sdk/oci-java-sdk-circuitbreaker@3.94.2",
+      "licenses": [
+        {
+          "name": "The Universal Permissive License (UPL), Version 1.0",
+          "url": "http://www.oracle.com/technetwork/licenses/upl-license-2927578.html",
+          "spdx": "UPL-1.0"
+        },
+        {
+          "name": "Apache License 2.0",
+          "url": "http://apache.org/licenses/LICENSE-2.0.html",
+          "spdx": "Apache-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/com/oracle/oci/sdk/oci-java-sdk-circuitbreaker/3.94.2/oci-java-sdk-circuitbreaker-3.94.2.pom",
+      "metadata_sha256": "f786b1dffb6a495859d35cc162a2ab3dc162522980c8e127aa2019fef2d14420",
+      "notice_files": [
+        "licenses/maven/com.oracle.oci.sdk__oci-java-sdk-circuitbreaker__3.94.2/LICENSE.txt",
+        "licenses/maven/com.oracle.oci.sdk__oci-java-sdk-circuitbreaker__3.94.2/NOTICE.txt"
+      ]
+    },
+    {
+      "group": "com.oracle.oci.sdk",
+      "name": "oci-java-sdk-common-httpclient-jersey",
+      "version": "3.94.2",
+      "file": "oci-java-sdk-common-httpclient-jersey-3.94.2.jar",
+      "sha256": "c0ad61d9e8ce53d72787744e76b99d8880c312fc90622e169a411d940392d6d7",
+      "ecosystem": "Maven",
+      "identity": "com.oracle.oci.sdk:oci-java-sdk-common-httpclient-jersey:3.94.2",
+      "purl": "pkg:maven/com.oracle.oci.sdk/oci-java-sdk-common-httpclient-jersey@3.94.2",
+      "licenses": [
+        {
+          "name": "The Universal Permissive License (UPL), Version 1.0",
+          "url": "http://www.oracle.com/technetwork/licenses/upl-license-2927578.html",
+          "spdx": "UPL-1.0"
+        },
+        {
+          "name": "Apache License 2.0",
+          "url": "http://apache.org/licenses/LICENSE-2.0.html",
+          "spdx": "Apache-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/com/oracle/oci/sdk/oci-java-sdk-common-httpclient-jersey/3.94.2/oci-java-sdk-common-httpclient-jersey-3.94.2.pom",
+      "metadata_sha256": "f6b713e493ac15ea01e218a7377be99c827a302aa6858cf50befb20845005900",
+      "notice_files": [
+        "licenses/maven/com.oracle.oci.sdk__oci-java-sdk-common-httpclient-jersey__3.94.2/LICENSE.txt",
+        "licenses/maven/com.oracle.oci.sdk__oci-java-sdk-common-httpclient-jersey__3.94.2/NOTICE.txt"
+      ]
+    },
+    {
+      "group": "com.oracle.oci.sdk",
+      "name": "oci-java-sdk-common-httpclient",
+      "version": "3.94.2",
+      "file": "oci-java-sdk-common-httpclient-3.94.2.jar",
+      "sha256": "138a6e8579ca3335dbeb9cbb07b6b8e47593dedddd9cc62b24c0de720a6e888b",
+      "ecosystem": "Maven",
+      "identity": "com.oracle.oci.sdk:oci-java-sdk-common-httpclient:3.94.2",
+      "purl": "pkg:maven/com.oracle.oci.sdk/oci-java-sdk-common-httpclient@3.94.2",
+      "licenses": [
+        {
+          "name": "The Universal Permissive License (UPL), Version 1.0",
+          "url": "http://www.oracle.com/technetwork/licenses/upl-license-2927578.html",
+          "spdx": "UPL-1.0"
+        },
+        {
+          "name": "Apache License 2.0",
+          "url": "http://apache.org/licenses/LICENSE-2.0.html",
+          "spdx": "Apache-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/com/oracle/oci/sdk/oci-java-sdk-common-httpclient/3.94.2/oci-java-sdk-common-httpclient-3.94.2.pom",
+      "metadata_sha256": "da4d9cdcda1601e24c50736aa3a785e16f9a7006d4d31ceccdf513eaf45cf42c",
+      "notice_files": [
+        "licenses/maven/com.oracle.oci.sdk__oci-java-sdk-common-httpclient__3.94.2/LICENSE.txt",
+        "licenses/maven/com.oracle.oci.sdk__oci-java-sdk-common-httpclient__3.94.2/NOTICE.txt"
+      ]
+    },
+    {
+      "group": "com.oracle.oci.sdk",
+      "name": "oci-java-sdk-common",
+      "version": "3.94.2",
+      "file": "oci-java-sdk-common-3.94.2.jar",
+      "sha256": "04343833c37bc20c77c3f278ea2600380b6b226c0d2aba9547be49c035cc4aff",
+      "ecosystem": "Maven",
+      "identity": "com.oracle.oci.sdk:oci-java-sdk-common:3.94.2",
+      "purl": "pkg:maven/com.oracle.oci.sdk/oci-java-sdk-common@3.94.2",
+      "licenses": [
+        {
+          "name": "The Universal Permissive License (UPL), Version 1.0",
+          "url": "http://www.oracle.com/technetwork/licenses/upl-license-2927578.html",
+          "spdx": "UPL-1.0"
+        },
+        {
+          "name": "Apache License 2.0",
+          "url": "http://apache.org/licenses/LICENSE-2.0.html",
+          "spdx": "Apache-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/com/oracle/oci/sdk/oci-java-sdk-common/3.94.2/oci-java-sdk-common-3.94.2.pom",
+      "metadata_sha256": "a8a6ff9bb8b69a0cf8c45b1865ae87d6643a2844f9996c20020bd813317d44bc",
+      "notice_files": [
+        "licenses/maven/com.oracle.oci.sdk__oci-java-sdk-common__3.94.2/LICENSE.txt",
+        "licenses/maven/com.oracle.oci.sdk__oci-java-sdk-common__3.94.2/NOTICE.txt"
+      ]
+    },
+    {
+      "group": "com.oracle.oci.sdk",
+      "name": "oci-java-sdk-objectstorage-extensions",
+      "version": "3.94.2",
+      "file": "oci-java-sdk-objectstorage-extensions-3.94.2.jar",
+      "sha256": "4ac3c2e2cc6de5e8933b8b216ab8ea7331489ae721cf64dab8e2146139703bf6",
+      "ecosystem": "Maven",
+      "identity": "com.oracle.oci.sdk:oci-java-sdk-objectstorage-extensions:3.94.2",
+      "purl": "pkg:maven/com.oracle.oci.sdk/oci-java-sdk-objectstorage-extensions@3.94.2",
+      "licenses": [
+        {
+          "name": "The Universal Permissive License (UPL), Version 1.0",
+          "url": "http://www.oracle.com/technetwork/licenses/upl-license-2927578.html",
+          "spdx": "UPL-1.0"
+        },
+        {
+          "name": "Apache License 2.0",
+          "url": "http://apache.org/licenses/LICENSE-2.0.html",
+          "spdx": "Apache-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/com/oracle/oci/sdk/oci-java-sdk-objectstorage-extensions/3.94.2/oci-java-sdk-objectstorage-extensions-3.94.2.pom",
+      "metadata_sha256": "5126c76ecf605b883c074db5fc6c4d1775945597511a5e9afa2f26f487c85856",
+      "notice_files": [
+        "licenses/maven/com.oracle.oci.sdk__oci-java-sdk-objectstorage-extensions__3.94.2/LICENSE.txt",
+        "licenses/maven/com.oracle.oci.sdk__oci-java-sdk-objectstorage-extensions__3.94.2/NOTICE.txt"
+      ]
+    },
+    {
+      "group": "com.oracle.oci.sdk",
+      "name": "oci-java-sdk-objectstorage-generated",
+      "version": "3.94.2",
+      "file": "oci-java-sdk-objectstorage-generated-3.94.2.jar",
+      "sha256": "27dddf1d124b994738e58669db816d7e6f28b7c84ad52be9273a9147c3dd9c77",
+      "ecosystem": "Maven",
+      "identity": "com.oracle.oci.sdk:oci-java-sdk-objectstorage-generated:3.94.2",
+      "purl": "pkg:maven/com.oracle.oci.sdk/oci-java-sdk-objectstorage-generated@3.94.2",
+      "licenses": [
+        {
+          "name": "The Universal Permissive License (UPL), Version 1.0",
+          "url": "http://www.oracle.com/technetwork/licenses/upl-license-2927578.html",
+          "spdx": "UPL-1.0"
+        },
+        {
+          "name": "Apache License 2.0",
+          "url": "http://apache.org/licenses/LICENSE-2.0.html",
+          "spdx": "Apache-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/com/oracle/oci/sdk/oci-java-sdk-objectstorage-generated/3.94.2/oci-java-sdk-objectstorage-generated-3.94.2.pom",
+      "metadata_sha256": "bd18a754e92d28c1ccb99968fea7edea8444987b4eda6bba17508cde0fca5516",
+      "notice_files": [
+        "licenses/maven/com.oracle.oci.sdk__oci-java-sdk-objectstorage-generated__3.94.2/LICENSE.txt",
+        "licenses/maven/com.oracle.oci.sdk__oci-java-sdk-objectstorage-generated__3.94.2/NOTICE.txt"
+      ]
+    },
+    {
+      "group": "com.oracle.oci.sdk",
+      "name": "oci-java-sdk-objectstorage",
+      "version": "3.94.2",
+      "file": "oci-java-sdk-objectstorage-3.94.2.jar",
+      "sha256": "91b439a52b622ff7f5507e2bbde857a92eee404d8a6849dc22ee26e7e32ef49d",
+      "ecosystem": "Maven",
+      "identity": "com.oracle.oci.sdk:oci-java-sdk-objectstorage:3.94.2",
+      "purl": "pkg:maven/com.oracle.oci.sdk/oci-java-sdk-objectstorage@3.94.2",
+      "licenses": [
+        {
+          "name": "The Universal Permissive License (UPL), Version 1.0",
+          "url": "http://www.oracle.com/technetwork/licenses/upl-license-2927578.html",
+          "spdx": "UPL-1.0"
+        },
+        {
+          "name": "Apache License 2.0",
+          "url": "http://apache.org/licenses/LICENSE-2.0.html",
+          "spdx": "Apache-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/com/oracle/oci/sdk/oci-java-sdk-objectstorage/3.94.2/oci-java-sdk-objectstorage-3.94.2.pom",
+      "metadata_sha256": "4d00f548e9910dba4355dce6df99f8b1d2efcce01867682ae0b0399b87825a5b",
+      "notice_files": [
+        "licenses/maven/com.oracle.oci.sdk__oci-java-sdk-objectstorage__3.94.2/LICENSE.txt",
+        "licenses/maven/com.oracle.oci.sdk__oci-java-sdk-objectstorage__3.94.2/NOTICE.txt"
+      ]
+    },
+    {
+      "group": "commons-codec",
+      "name": "commons-codec",
+      "version": "1.17.1",
+      "file": "commons-codec-1.17.1.jar",
+      "sha256": "f9f6cb103f2ddc3c99a9d80ada2ae7bf0685111fd6bffccb72033d1da4e6ff23",
+      "ecosystem": "Maven",
+      "identity": "commons-codec:commons-codec:1.17.1",
+      "purl": "pkg:maven/commons-codec/commons-codec@1.17.1",
+      "licenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdx": "Apache-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.17.1/commons-codec-1.17.1.pom",
+      "metadata_sha256": "7fa0db4d8150daf932958b8aea89ee24abb4d18e2316a5de535278fc131512a0",
+      "notice_files": [
+        "licenses/maven/commons-codec__commons-codec__1.17.1/META-INF_LICENSE.txt",
+        "licenses/maven/commons-codec__commons-codec__1.17.1/META-INF_NOTICE.txt"
+      ]
+    },
+    {
+      "group": "commons-io",
+      "name": "commons-io",
+      "version": "2.16.1",
+      "file": "commons-io-2.16.1.jar",
+      "sha256": "f41f7baacd716896447ace9758621f62c1c6b0a91d89acee488da26fc477c84f",
+      "ecosystem": "Maven",
+      "identity": "commons-io:commons-io:2.16.1",
+      "purl": "pkg:maven/commons-io/commons-io@2.16.1",
+      "licenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdx": "Apache-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/commons-io/commons-io/2.16.1/commons-io-2.16.1.pom",
+      "metadata_sha256": "5777d292251c7895c04a4c57015683ec3b353a12486c9b3e7178e9b0b3c38fff",
+      "notice_files": [
+        "licenses/maven/commons-io__commons-io__2.16.1/META-INF_LICENSE.txt",
+        "licenses/maven/commons-io__commons-io__2.16.1/META-INF_NOTICE.txt"
+      ]
+    },
+    {
+      "group": "commons-logging",
+      "name": "commons-logging",
+      "version": "1.2",
+      "file": "commons-logging-1.2.jar",
+      "sha256": "daddea1ea0be0f56978ab3006b8ac92834afeefbd9b7e4e6316fca57df0fa636",
+      "ecosystem": "Maven",
+      "identity": "commons-logging:commons-logging:1.2",
+      "purl": "pkg:maven/commons-logging/commons-logging@1.2",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdx": "Apache-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/commons-logging/commons-logging/1.2/commons-logging-1.2.pom",
+      "metadata_sha256": "c91ab5aa570d86f6fd07cc158ec6bc2c50080402972ee9179fe24100739fbb20",
+      "notice_files": [
+        "licenses/maven/commons-logging__commons-logging__1.2/META-INF_NOTICE.txt",
+        "licenses/maven/commons-logging__commons-logging__1.2/META-INF_LICENSE.txt"
+      ]
+    },
+    {
+      "ecosystem": "Go",
+      "identity": "github.com/bmatcuk/doublestar/v4@v4.9.1",
+      "name": "github.com/bmatcuk/doublestar/v4",
+      "version": "v4.9.1",
+      "purl": "pkg:golang/github.com/bmatcuk/doublestar/v4@v4.9.1",
+      "go_sum": "h1:X8jg9rRZmJd4yRy7ZeNDRnM+T3ZfHv15JiBJ/avrEXE=",
+      "notice_files": [
+        "licenses/go/github.com_bmatcuk_doublestar_v4_v4.9.1/LICENSE"
+      ],
+      "licenses": []
+    },
+    {
+      "ecosystem": "Go",
+      "identity": "github.com/gofrs/flock@v0.10.0",
+      "name": "github.com/gofrs/flock",
+      "version": "v0.10.0",
+      "purl": "pkg:golang/github.com/gofrs/flock@v0.10.0",
+      "go_sum": "h1:SHMXenfaB03KbroETaCMtbBg3Yn29v4w1r+tgy4ff4k=",
+      "notice_files": [
+        "licenses/go/github.com_gofrs_flock_v0.10.0/LICENSE"
+      ],
+      "licenses": []
+    },
+    {
+      "ecosystem": "Go",
+      "identity": "github.com/oracle/oci-go-sdk/v65@v65.122.0",
+      "name": "github.com/oracle/oci-go-sdk/v65",
+      "version": "v65.122.0",
+      "purl": "pkg:golang/github.com/oracle/oci-go-sdk/v65@v65.122.0",
+      "go_sum": "h1:yB587yZUGe/syyyp1CHlW74EXo38Rfye5vD3Ox4Cdq4=",
+      "notice_files": [
+        "licenses/go/github.com_oracle_oci-go-sdk_v65_v65.122.0/NOTICE.txt",
+        "licenses/go/github.com_oracle_oci-go-sdk_v65_v65.122.0/LICENSE.txt"
+      ],
+      "licenses": []
+    },
+    {
+      "ecosystem": "Go",
+      "identity": "github.com/sony/gobreaker/v2@v2.4.0",
+      "name": "github.com/sony/gobreaker/v2",
+      "version": "v2.4.0",
+      "purl": "pkg:golang/github.com/sony/gobreaker/v2@v2.4.0",
+      "go_sum": "h1:g2KJRW1Ubty3+ZOcSEUN7K+REQJdN6yo6XvaML+jptg=",
+      "notice_files": [
+        "licenses/go/github.com_sony_gobreaker_v2_v2.4.0/LICENSE"
+      ],
+      "licenses": []
+    },
+    {
+      "ecosystem": "Go",
+      "identity": "github.com/youmark/pkcs8@v0.0.0-20240726163527-a2c0da244d78",
+      "name": "github.com/youmark/pkcs8",
+      "version": "v0.0.0-20240726163527-a2c0da244d78",
+      "purl": "pkg:golang/github.com/youmark/pkcs8@v0.0.0-20240726163527-a2c0da244d78",
+      "go_sum": "h1:ilQV1hzziu+LLM3zUTJ0trRztfwgjqKnBWNtSRkbmwM=",
+      "notice_files": [
+        "licenses/go/github.com_youmark_pkcs8_v0.0.0-20240726163527-a2c0da244d78/LICENSE"
+      ],
+      "licenses": []
+    },
+    {
+      "ecosystem": "Go",
+      "identity": "golang.org/x/crypto@v0.52.0",
+      "name": "golang.org/x/crypto",
+      "version": "v0.52.0",
+      "purl": "pkg:golang/golang.org/x/crypto@v0.52.0",
+      "go_sum": "h1:RMs7fP2rXdep0CftQlK8Uf+kibLm7qkCcradZWYz988=",
+      "notice_files": [
+        "licenses/go/golang.org_x_crypto_v0.52.0/LICENSE",
+        "licenses/go/golang.org_x_crypto_v0.52.0/PATENTS"
+      ],
+      "licenses": []
+    },
+    {
+      "group": "io.github.resilience4j",
+      "name": "resilience4j-circuitbreaker",
+      "version": "1.7.1",
+      "file": "resilience4j-circuitbreaker-1.7.1.jar",
+      "sha256": "05ae08b684e6245b8d88bcb823dfd0a2994052098226bd1e614fb9828e5d13df",
+      "ecosystem": "Maven",
+      "identity": "io.github.resilience4j:resilience4j-circuitbreaker:1.7.1",
+      "purl": "pkg:maven/io.github.resilience4j/resilience4j-circuitbreaker@1.7.1",
+      "licenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "https://github.com/resilience4j/resilience4j/blob/master/LICENSE.txt",
+          "spdx": "Apache-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/io/github/resilience4j/resilience4j-circuitbreaker/1.7.1/resilience4j-circuitbreaker-1.7.1.pom",
+      "metadata_sha256": "61e9529a1d649bc5ba6e208cf2eff5c2f3a97fb716d063d60308c394465f16e3",
+      "notice_files": [
+        "licenses/maven/io.github.resilience4j__resilience4j-circuitbreaker__1.7.1/UPSTREAM-SOURCE-HEADERS.txt"
+      ]
+    },
+    {
+      "group": "io.github.resilience4j",
+      "name": "resilience4j-core",
+      "version": "1.7.1",
+      "file": "resilience4j-core-1.7.1.jar",
+      "sha256": "3153a2c96c3e3b31122a7fa8ca8ea1ab0f305bf82d096c291b7416443fff6491",
+      "ecosystem": "Maven",
+      "identity": "io.github.resilience4j:resilience4j-core:1.7.1",
+      "purl": "pkg:maven/io.github.resilience4j/resilience4j-core@1.7.1",
+      "licenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "https://github.com/resilience4j/resilience4j/blob/master/LICENSE.txt",
+          "spdx": "Apache-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/io/github/resilience4j/resilience4j-core/1.7.1/resilience4j-core-1.7.1.pom",
+      "metadata_sha256": "d982ea53e3fbcc2bb9c86e0aa19e8627034cf4a03f321e2391a3f8dc6dd9be59",
+      "notice_files": [
+        "licenses/maven/io.github.resilience4j__resilience4j-core__1.7.1/UPSTREAM-SOURCE-HEADERS.txt"
+      ]
+    },
+    {
+      "group": "io.vavr",
+      "name": "vavr-match",
+      "version": "0.10.2",
+      "file": "vavr-match-0.10.2.jar",
+      "sha256": "5d7a9515b05e3291194e04e641acf74a9a544c1caa1e2c24f59a1424c6ec8288",
+      "ecosystem": "Maven",
+      "identity": "io.vavr:vavr-match:0.10.2",
+      "purl": "pkg:maven/io.vavr/vavr-match@0.10.2",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdx": "Apache-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/io/vavr/vavr-match/0.10.2/vavr-match-0.10.2.pom",
+      "metadata_sha256": "4b0f8c0be98698b9187be651b55130967dd7e8dd356cff6c6edfd84f3e63e773",
+      "notice_files": [
+        "licenses/maven/io.vavr__vavr-match__0.10.2/UPSTREAM-SOURCE-HEADERS.txt"
+      ]
+    },
+    {
+      "group": "io.vavr",
+      "name": "vavr",
+      "version": "0.10.2",
+      "file": "vavr-0.10.2.jar",
+      "sha256": "1b2ae46cf352627e05b39ac1f1d3bda7b285a8f643cdc7472aea4aa279492e54",
+      "ecosystem": "Maven",
+      "identity": "io.vavr:vavr:0.10.2",
+      "purl": "pkg:maven/io.vavr/vavr@0.10.2",
+      "licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdx": "Apache-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/io/vavr/vavr/0.10.2/vavr-0.10.2.pom",
+      "metadata_sha256": "f85e2ae607e7b23824c0a08b007a059afd61cfac9f6afc87d7baf7de1a0d4cca",
+      "notice_files": [
+        "licenses/maven/io.vavr__vavr__0.10.2/UPSTREAM-SOURCE-HEADERS.txt"
+      ]
+    },
+    {
+      "group": "jakarta.annotation",
+      "name": "jakarta.annotation-api",
+      "version": "2.1.1",
+      "file": "jakarta.annotation-api-2.1.1.jar",
+      "sha256": "5f65fdaf424eee2b55e1d882ba9bb376be93fb09b37b808be6e22e8851c909fe",
+      "ecosystem": "Maven",
+      "identity": "jakarta.annotation:jakarta.annotation-api:2.1.1",
+      "purl": "pkg:maven/jakarta.annotation/jakarta.annotation-api@2.1.1",
+      "licenses": [
+        {
+          "name": "EPL 2.0",
+          "url": "http://www.eclipse.org/legal/epl-2.0",
+          "spdx": "EPL-2.0"
+        },
+        {
+          "name": "GPL2 w/ CPE",
+          "url": "https://www.gnu.org/software/classpath/license.html",
+          "spdx": "GPL-2.0-only WITH Classpath-exception-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.pom",
+      "metadata_sha256": "af650eca1de1b98741006acd82507e4408cffedd2fee33a0ea463d61508db7ec",
+      "notice_files": [
+        "licenses/maven/jakarta.annotation__jakarta.annotation-api__2.1.1/META-INF_LICENSE.md",
+        "licenses/maven/jakarta.annotation__jakarta.annotation-api__2.1.1/META-INF_NOTICE.md"
+      ]
+    },
+    {
+      "group": "jakarta.ws.rs",
+      "name": "jakarta.ws.rs-api",
+      "version": "2.1.6",
+      "file": "jakarta.ws.rs-api-2.1.6.jar",
+      "sha256": "4cea299c846c8a6e6470cbfc2f7c391bc29b9caa2f9264ac1064ba91691f4adf",
+      "ecosystem": "Maven",
+      "identity": "jakarta.ws.rs:jakarta.ws.rs-api:2.1.6",
+      "purl": "pkg:maven/jakarta.ws.rs/jakarta.ws.rs-api@2.1.6",
+      "licenses": [
+        {
+          "name": "EPL 2.0",
+          "url": "http://www.eclipse.org/legal/epl-2.0",
+          "spdx": "EPL-2.0"
+        },
+        {
+          "name": "GPL2 w/ CPE",
+          "url": "https://www.gnu.org/software/classpath/license.html",
+          "spdx": "GPL-2.0-only WITH Classpath-exception-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/jakarta/ws/rs/jakarta.ws.rs-api/2.1.6/jakarta.ws.rs-api-2.1.6.pom",
+      "metadata_sha256": "291c18a6dcc54766397774a5c12a2bc9a2f337f4aed62d3f9fbf6c06483b1f36",
+      "notice_files": [
+        "licenses/maven/jakarta.ws.rs__jakarta.ws.rs-api__2.1.6/META-INF_LICENSE.md",
+        "licenses/maven/jakarta.ws.rs__jakarta.ws.rs-api__2.1.6/META-INF_NOTICE.md"
+      ]
+    },
+    {
+      "group": "javax.annotation",
+      "name": "javax.annotation-api",
+      "version": "1.3.2",
+      "file": "javax.annotation-api-1.3.2.jar",
+      "sha256": "e04ba5195bcd555dc95650f7cc614d151e4bcd52d29a10b8aa2197f3ab89ab9b",
+      "ecosystem": "Maven",
+      "identity": "javax.annotation:javax.annotation-api:1.3.2",
+      "purl": "pkg:maven/javax.annotation/javax.annotation-api@1.3.2",
+      "licenses": [
+        {
+          "name": "CDDL + GPLv2 with classpath exception",
+          "url": "https://github.com/javaee/javax.annotation/blob/master/LICENSE",
+          "spdx": null
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/javax/annotation/javax.annotation-api/1.3.2/javax.annotation-api-1.3.2.pom",
+      "metadata_sha256": "46a4a251ca406e78e4853d7a2bae83282844a4992851439ee9a1f23716f06b97",
+      "notice_files": [
+        "licenses/maven/javax.annotation__javax.annotation-api__1.3.2/META-INF_LICENSE.txt"
+      ]
+    },
+    {
+      "group": "javax.xml.bind",
+      "name": "jaxb-api",
+      "version": "2.2.12",
+      "file": "jaxb-api-2.2.12.jar",
+      "sha256": "68a621ec18485f951d09ac76f43e57eee394dbe42cb8f2a4c59c93296fa9dcc6",
+      "ecosystem": "Maven",
+      "identity": "javax.xml.bind:jaxb-api:2.2.12",
+      "purl": "pkg:maven/javax.xml.bind/jaxb-api@2.2.12",
+      "licenses": [
+        {
+          "name": "CDDL 1.1",
+          "url": "https://glassfish.java.net/public/CDDL+GPL_1_1.html",
+          "spdx": "CDDL-1.1"
+        },
+        {
+          "name": "GPL2 w/ CPE",
+          "url": "https://glassfish.java.net/public/CDDL+GPL_1_1.html",
+          "spdx": "GPL-2.0-only WITH Classpath-exception-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/javax/xml/bind/jaxb-api/2.2.12/jaxb-api-2.2.12.pom",
+      "metadata_sha256": "1acd3c85d4cfe3c49ae1e2ac297742ba39da5bbb30a3ad0e4176ea6c6348fcef",
+      "notice_files": [
+        "licenses/maven/javax.xml.bind__jaxb-api__2.2.12/UPSTREAM-SOURCE-HEADERS.txt"
+      ]
+    },
+    {
+      "group": "org.apache.commons",
+      "name": "commons-compress",
+      "version": "1.27.1",
+      "file": "commons-compress-1.27.1.jar",
+      "sha256": "293d80f54b536b74095dcd7ea3cf0a29bbfc3402519281332495f4420d370d16",
+      "ecosystem": "Maven",
+      "identity": "org.apache.commons:commons-compress:1.27.1",
+      "purl": "pkg:maven/org.apache.commons/commons-compress@1.27.1",
+      "licenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdx": "Apache-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-compress/1.27.1/commons-compress-1.27.1.pom",
+      "metadata_sha256": "df8cc1a8387d4ce842363b7209fdc6d35df9763839fd3fcab558a0f83f9d841c",
+      "notice_files": [
+        "licenses/maven/org.apache.commons__commons-compress__1.27.1/META-INF_LICENSE.txt",
+        "licenses/maven/org.apache.commons__commons-compress__1.27.1/META-INF_NOTICE.txt"
+      ]
+    },
+    {
+      "group": "org.apache.commons",
+      "name": "commons-lang3",
+      "version": "3.18.0",
+      "file": "commons-lang3-3.18.0.jar",
+      "sha256": "4eeeae8d20c078abb64b015ec158add383ac581571cddc45c68f0c9ae0230720",
+      "ecosystem": "Maven",
+      "identity": "org.apache.commons:commons-lang3:3.18.0",
+      "purl": "pkg:maven/org.apache.commons/commons-lang3@3.18.0",
+      "licenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdx": "Apache-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.18.0/commons-lang3-3.18.0.pom",
+      "metadata_sha256": "aa254b373b6f6d46bc9dca86331b072a8ab86eb25ea9921fd439618392e98a16",
+      "notice_files": [
+        "licenses/maven/org.apache.commons__commons-lang3__3.18.0/META-INF_LICENSE.txt",
+        "licenses/maven/org.apache.commons__commons-lang3__3.18.0/META-INF_NOTICE.txt"
+      ]
+    },
+    {
+      "group": "org.apache.httpcomponents",
+      "name": "httpclient",
+      "version": "4.5.14",
+      "file": "httpclient-4.5.14.jar",
+      "sha256": "c8bc7e1c51a6d4ce72f40d2ebbabf1c4b68bfe76e732104b04381b493478e9d6",
+      "ecosystem": "Maven",
+      "identity": "org.apache.httpcomponents:httpclient:4.5.14",
+      "purl": "pkg:maven/org.apache.httpcomponents/httpclient@4.5.14",
+      "licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdx": "Apache-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpclient/4.5.14/httpclient-4.5.14.pom",
+      "metadata_sha256": "f18355af4cf80a8a4ef04ebd742a47e90a7eaf080c725b2095dbc4fc5dbdefb7",
+      "notice_files": [
+        "licenses/maven/org.apache.httpcomponents__httpclient__4.5.14/META-INF_NOTICE",
+        "licenses/maven/org.apache.httpcomponents__httpclient__4.5.14/META-INF_LICENSE"
+      ]
+    },
+    {
+      "group": "org.apache.httpcomponents",
+      "name": "httpcore",
+      "version": "4.4.16",
+      "file": "httpcore-4.4.16.jar",
+      "sha256": "6c9b3dd142a09dc468e23ad39aad6f75a0f2b85125104469f026e52a474e464f",
+      "ecosystem": "Maven",
+      "identity": "org.apache.httpcomponents:httpcore:4.4.16",
+      "purl": "pkg:maven/org.apache.httpcomponents/httpcore@4.4.16",
+      "licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdx": "Apache-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcore/4.4.16/httpcore-4.4.16.pom",
+      "metadata_sha256": "3cbad849b35dacfe6cec31adada2c623c026c3261141b0d26eec7e399c6cd7fa",
+      "notice_files": [
+        "licenses/maven/org.apache.httpcomponents__httpcore__4.4.16/META-INF_NOTICE",
+        "licenses/maven/org.apache.httpcomponents__httpcore__4.4.16/META-INF_LICENSE"
+      ]
+    },
+    {
+      "group": "org.glassfish.hk2.external",
+      "name": "aopalliance-repackaged",
+      "version": "2.6.1",
+      "file": "aopalliance-repackaged-2.6.1.jar",
+      "sha256": "bad77f9278d753406360af9e4747bd9b3161554ea9cd3d62411a0ae1f2c141fd",
+      "ecosystem": "Maven",
+      "identity": "org.glassfish.hk2.external:aopalliance-repackaged:2.6.1",
+      "purl": "pkg:maven/org.glassfish.hk2.external/aopalliance-repackaged@2.6.1",
+      "licenses": [
+        {
+          "name": "EPL 2.0",
+          "url": "http://www.eclipse.org/legal/epl-2.0",
+          "spdx": "EPL-2.0"
+        },
+        {
+          "name": "GPL2 w/ CPE",
+          "url": "https://www.gnu.org/software/classpath/license.html",
+          "spdx": "GPL-2.0-only WITH Classpath-exception-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/org/glassfish/hk2/external/aopalliance-repackaged/2.6.1/aopalliance-repackaged-2.6.1.pom",
+      "metadata_sha256": "e13010bfeb86d715371689766e116545b959f73855fb3b328d3e26e4514f90b4",
+      "notice_files": [
+        "licenses/maven/org.glassfish.hk2.external__aopalliance-repackaged__2.6.1/META-INF_LICENSE.md",
+        "licenses/maven/org.glassfish.hk2.external__aopalliance-repackaged__2.6.1/META-INF_NOTICE.md"
+      ]
+    },
+    {
+      "group": "org.glassfish.hk2.external",
+      "name": "jakarta.inject",
+      "version": "2.6.1",
+      "file": "jakarta.inject-2.6.1.jar",
+      "sha256": "5e88c123b3e41bca788b2683118867d9b6dec714247ea91c588aed46a36ee24f",
+      "ecosystem": "Maven",
+      "identity": "org.glassfish.hk2.external:jakarta.inject:2.6.1",
+      "purl": "pkg:maven/org.glassfish.hk2.external/jakarta.inject@2.6.1",
+      "licenses": [
+        {
+          "name": "EPL 2.0",
+          "url": "http://www.eclipse.org/legal/epl-2.0",
+          "spdx": "EPL-2.0"
+        },
+        {
+          "name": "GPL2 w/ CPE",
+          "url": "https://www.gnu.org/software/classpath/license.html",
+          "spdx": "GPL-2.0-only WITH Classpath-exception-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/org/glassfish/hk2/external/jakarta.inject/2.6.1/jakarta.inject-2.6.1.pom",
+      "metadata_sha256": "ebb704c91172dc44a9a1d1298117ce7a17606a90c28257b012e39b0cef898333",
+      "notice_files": [
+        "licenses/maven/org.glassfish.hk2.external__jakarta.inject__2.6.1/META-INF_LICENSE.md",
+        "licenses/maven/org.glassfish.hk2.external__jakarta.inject__2.6.1/META-INF_NOTICE.md"
+      ]
+    },
+    {
+      "group": "org.glassfish.hk2",
+      "name": "hk2-api",
+      "version": "2.6.1",
+      "file": "hk2-api-2.6.1.jar",
+      "sha256": "c2cb80a01e58440ae57d5ee59af4d4d94e5180e04aff112b0cb611c07d61e773",
+      "ecosystem": "Maven",
+      "identity": "org.glassfish.hk2:hk2-api:2.6.1",
+      "purl": "pkg:maven/org.glassfish.hk2/hk2-api@2.6.1",
+      "licenses": [
+        {
+          "name": "EPL 2.0",
+          "url": "http://www.eclipse.org/legal/epl-2.0",
+          "spdx": "EPL-2.0"
+        },
+        {
+          "name": "GPL2 w/ CPE",
+          "url": "https://www.gnu.org/software/classpath/license.html",
+          "spdx": "GPL-2.0-only WITH Classpath-exception-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/org/glassfish/hk2/hk2-api/2.6.1/hk2-api-2.6.1.pom",
+      "metadata_sha256": "b46e5026c9d325bf72d84a8c9022bd508b81cf118ca46899c23ccf2307a8bb8b",
+      "notice_files": [
+        "licenses/maven/org.glassfish.hk2__hk2-api__2.6.1/META-INF_LICENSE.md",
+        "licenses/maven/org.glassfish.hk2__hk2-api__2.6.1/META-INF_NOTICE.md"
+      ]
+    },
+    {
+      "group": "org.glassfish.hk2",
+      "name": "hk2-locator",
+      "version": "2.6.1",
+      "file": "hk2-locator-2.6.1.jar",
+      "sha256": "febc668deb9f2000c76bd4918d8086c0a4c74d07bd0c60486b72c6bd38b62874",
+      "ecosystem": "Maven",
+      "identity": "org.glassfish.hk2:hk2-locator:2.6.1",
+      "purl": "pkg:maven/org.glassfish.hk2/hk2-locator@2.6.1",
+      "licenses": [
+        {
+          "name": "EPL 2.0",
+          "url": "http://www.eclipse.org/legal/epl-2.0",
+          "spdx": "EPL-2.0"
+        },
+        {
+          "name": "GPL2 w/ CPE",
+          "url": "https://www.gnu.org/software/classpath/license.html",
+          "spdx": "GPL-2.0-only WITH Classpath-exception-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/org/glassfish/hk2/hk2-locator/2.6.1/hk2-locator-2.6.1.pom",
+      "metadata_sha256": "a9b94b0f220f268afe6806c4922957a7208354b7daef8be8a282458621f5d6a8",
+      "notice_files": [
+        "licenses/maven/org.glassfish.hk2__hk2-locator__2.6.1/META-INF_LICENSE.md",
+        "licenses/maven/org.glassfish.hk2__hk2-locator__2.6.1/META-INF_NOTICE.md"
+      ]
+    },
+    {
+      "group": "org.glassfish.hk2",
+      "name": "hk2-utils",
+      "version": "2.6.1",
+      "file": "hk2-utils-2.6.1.jar",
+      "sha256": "30727f79086452fdefdab08451d982c2082aa239d9f75cdeb1ba271e3c887036",
+      "ecosystem": "Maven",
+      "identity": "org.glassfish.hk2:hk2-utils:2.6.1",
+      "purl": "pkg:maven/org.glassfish.hk2/hk2-utils@2.6.1",
+      "licenses": [
+        {
+          "name": "EPL 2.0",
+          "url": "http://www.eclipse.org/legal/epl-2.0",
+          "spdx": "EPL-2.0"
+        },
+        {
+          "name": "GPL2 w/ CPE",
+          "url": "https://www.gnu.org/software/classpath/license.html",
+          "spdx": "GPL-2.0-only WITH Classpath-exception-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/org/glassfish/hk2/hk2-utils/2.6.1/hk2-utils-2.6.1.pom",
+      "metadata_sha256": "76a3df8a2f780ab062bc589a460e31beb15a4df1e427fd1067520955c5d7b94d",
+      "notice_files": [
+        "licenses/maven/org.glassfish.hk2__hk2-utils__2.6.1/META-INF_NOTICE.md",
+        "licenses/maven/org.glassfish.hk2__hk2-utils__2.6.1/META-INF_LICENSE.md"
+      ]
+    },
+    {
+      "group": "org.glassfish.hk2",
+      "name": "osgi-resource-locator",
+      "version": "1.0.3",
+      "file": "osgi-resource-locator-1.0.3.jar",
+      "sha256": "aab5d7849f7cfcda2cc7c541ba1bd365151d42276f151c825387245dfde3dd74",
+      "ecosystem": "Maven",
+      "identity": "org.glassfish.hk2:osgi-resource-locator:1.0.3",
+      "purl": "pkg:maven/org.glassfish.hk2/osgi-resource-locator@1.0.3",
+      "licenses": [
+        {
+          "name": "EPL 2.0",
+          "url": "http://www.eclipse.org/legal/epl-2.0",
+          "spdx": "EPL-2.0"
+        },
+        {
+          "name": "GPL2 w/ CPE",
+          "url": "https://www.gnu.org/software/classpath/license.html",
+          "spdx": "GPL-2.0-only WITH Classpath-exception-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/org/glassfish/hk2/osgi-resource-locator/1.0.3/osgi-resource-locator-1.0.3.pom",
+      "metadata_sha256": "8b6622eb81e557299fbd9aa854bc5ac76d307f7ae5e770586489a58bb5338b2a",
+      "notice_files": [
+        "licenses/maven/org.glassfish.hk2__osgi-resource-locator__1.0.3/UPSTREAM-SOURCE-HEADERS.txt"
+      ]
+    },
+    {
+      "group": "org.glassfish.jersey.connectors",
+      "name": "jersey-apache-connector",
+      "version": "2.47",
+      "file": "jersey-apache-connector-2.47.jar",
+      "sha256": "c89c0e78a429168be705cd778e9feb344ac2f838461f7c5882c670ff20cb6075",
+      "ecosystem": "Maven",
+      "identity": "org.glassfish.jersey.connectors:jersey-apache-connector:2.47",
+      "purl": "pkg:maven/org.glassfish.jersey.connectors/jersey-apache-connector@2.47",
+      "licenses": [
+        {
+          "name": "EPL 2.0",
+          "url": "http://www.eclipse.org/legal/epl-2.0",
+          "spdx": "EPL-2.0"
+        },
+        {
+          "name": "GPL2 w/ CPE",
+          "url": "https://www.gnu.org/software/classpath/license.html",
+          "spdx": "GPL-2.0-only WITH Classpath-exception-2.0"
+        },
+        {
+          "name": "EDL 1.0",
+          "url": "http://www.eclipse.org/org/documents/edl-v10.php",
+          "spdx": "BSD-3-Clause"
+        },
+        {
+          "name": "BSD 2-Clause",
+          "url": "https://opensource.org/licenses/BSD-2-Clause",
+          "spdx": "BSD-2-Clause"
+        },
+        {
+          "name": "Apache License, 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.html",
+          "spdx": "Apache-2.0"
+        },
+        {
+          "name": "Public Domain",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "spdx": "CC0-1.0"
+        },
+        {
+          "name": "Modified BSD",
+          "url": "https://asm.ow2.io/license.html",
+          "spdx": "BSD-3-Clause"
+        },
+        {
+          "name": "jQuery license",
+          "url": "jquery.org/license",
+          "spdx": null
+        },
+        {
+          "name": "MIT license",
+          "url": "http://www.opensource.org/licenses/mit-license.php",
+          "spdx": "MIT"
+        },
+        {
+          "name": "W3C license",
+          "url": "https://www.w3.org/Consortium/Legal/copyright-documents-19990405",
+          "spdx": "W3C-19980720"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/org/glassfish/jersey/connectors/jersey-apache-connector/2.47/jersey-apache-connector-2.47.pom",
+      "metadata_sha256": "9ca588eddd64941db38111f5f2518301325655ae568acad8a0b16b8567a3f67c",
+      "notice_files": [
+        "licenses/maven/org.glassfish.jersey.connectors__jersey-apache-connector__2.47/META-INF_LICENSE.md",
+        "licenses/maven/org.glassfish.jersey.connectors__jersey-apache-connector__2.47/META-INF_NOTICE.md"
+      ]
+    },
+    {
+      "group": "org.glassfish.jersey.core",
+      "name": "jersey-client",
+      "version": "2.47",
+      "file": "jersey-client-2.47.jar",
+      "sha256": "52764b5eb0eec1dcacf1a710e966f84f2e425ba09da07bc4628bc1071b6f81db",
+      "ecosystem": "Maven",
+      "identity": "org.glassfish.jersey.core:jersey-client:2.47",
+      "purl": "pkg:maven/org.glassfish.jersey.core/jersey-client@2.47",
+      "licenses": [
+        {
+          "name": "EPL 2.0",
+          "url": "http://www.eclipse.org/legal/epl-2.0",
+          "spdx": "EPL-2.0"
+        },
+        {
+          "name": "GPL2 w/ CPE",
+          "url": "https://www.gnu.org/software/classpath/license.html",
+          "spdx": "GPL-2.0-only WITH Classpath-exception-2.0"
+        },
+        {
+          "name": "EDL 1.0",
+          "url": "http://www.eclipse.org/org/documents/edl-v10.php",
+          "spdx": "BSD-3-Clause"
+        },
+        {
+          "name": "BSD 2-Clause",
+          "url": "https://opensource.org/licenses/BSD-2-Clause",
+          "spdx": "BSD-2-Clause"
+        },
+        {
+          "name": "Apache License, 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.html",
+          "spdx": "Apache-2.0"
+        },
+        {
+          "name": "Public Domain",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "spdx": "CC0-1.0"
+        },
+        {
+          "name": "Modified BSD",
+          "url": "https://asm.ow2.io/license.html",
+          "spdx": "BSD-3-Clause"
+        },
+        {
+          "name": "jQuery license",
+          "url": "jquery.org/license",
+          "spdx": null
+        },
+        {
+          "name": "MIT license",
+          "url": "http://www.opensource.org/licenses/mit-license.php",
+          "spdx": "MIT"
+        },
+        {
+          "name": "W3C license",
+          "url": "https://www.w3.org/Consortium/Legal/copyright-documents-19990405",
+          "spdx": "W3C-19980720"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/org/glassfish/jersey/core/jersey-client/2.47/jersey-client-2.47.pom",
+      "metadata_sha256": "a9bf54ada812025c916f2e051d5e81e876ab3773e23f27a56ff48150799beb61",
+      "notice_files": [
+        "licenses/maven/org.glassfish.jersey.core__jersey-client__2.47/META-INF_LICENSE.md",
+        "licenses/maven/org.glassfish.jersey.core__jersey-client__2.47/META-INF_NOTICE.md"
+      ]
+    },
+    {
+      "group": "org.glassfish.jersey.core",
+      "name": "jersey-common",
+      "version": "2.47",
+      "file": "jersey-common-2.47.jar",
+      "sha256": "eea8da0d057bd15b7a1d198f4ac2a2b966368e63bd1c0d566527c02619be54de",
+      "ecosystem": "Maven",
+      "identity": "org.glassfish.jersey.core:jersey-common:2.47",
+      "purl": "pkg:maven/org.glassfish.jersey.core/jersey-common@2.47",
+      "licenses": [
+        {
+          "name": "EPL 2.0",
+          "url": "http://www.eclipse.org/legal/epl-2.0",
+          "spdx": "EPL-2.0"
+        },
+        {
+          "name": "The GNU General Public License (GPL), Version 2, With Classpath Exception",
+          "url": "https://www.gnu.org/software/classpath/license.html",
+          "spdx": "GPL-2.0-only WITH Classpath-exception-2.0"
+        },
+        {
+          "name": "Apache License, 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.html",
+          "spdx": "Apache-2.0"
+        },
+        {
+          "name": "Public Domain",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "spdx": "CC0-1.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/org/glassfish/jersey/core/jersey-common/2.47/jersey-common-2.47.pom",
+      "metadata_sha256": "b0af448503bc74e4c83e0230241f4ee57a06dcc9cf31b57a91e4d6d2ee7a1529",
+      "notice_files": [
+        "licenses/maven/org.glassfish.jersey.core__jersey-common__2.47/META-INF_LICENSE.md",
+        "licenses/maven/org.glassfish.jersey.core__jersey-common__2.47/META-INF_NOTICE.markdown",
+        "licenses/maven/org.glassfish.jersey.core__jersey-common__2.47/META-INF_NOTICE.md"
+      ]
+    },
+    {
+      "group": "org.glassfish.jersey.ext",
+      "name": "jersey-entity-filtering",
+      "version": "2.47",
+      "file": "jersey-entity-filtering-2.47.jar",
+      "sha256": "4795c3aaaaeec5739693b49148790f8c549d4a23eabef8114a03741fff8c9aac",
+      "ecosystem": "Maven",
+      "identity": "org.glassfish.jersey.ext:jersey-entity-filtering:2.47",
+      "purl": "pkg:maven/org.glassfish.jersey.ext/jersey-entity-filtering@2.47",
+      "licenses": [
+        {
+          "name": "EPL 2.0",
+          "url": "http://www.eclipse.org/legal/epl-2.0",
+          "spdx": "EPL-2.0"
+        },
+        {
+          "name": "GPL2 w/ CPE",
+          "url": "https://www.gnu.org/software/classpath/license.html",
+          "spdx": "GPL-2.0-only WITH Classpath-exception-2.0"
+        },
+        {
+          "name": "EDL 1.0",
+          "url": "http://www.eclipse.org/org/documents/edl-v10.php",
+          "spdx": "BSD-3-Clause"
+        },
+        {
+          "name": "BSD 2-Clause",
+          "url": "https://opensource.org/licenses/BSD-2-Clause",
+          "spdx": "BSD-2-Clause"
+        },
+        {
+          "name": "Apache License, 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.html",
+          "spdx": "Apache-2.0"
+        },
+        {
+          "name": "Public Domain",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "spdx": "CC0-1.0"
+        },
+        {
+          "name": "Modified BSD",
+          "url": "https://asm.ow2.io/license.html",
+          "spdx": "BSD-3-Clause"
+        },
+        {
+          "name": "jQuery license",
+          "url": "jquery.org/license",
+          "spdx": null
+        },
+        {
+          "name": "MIT license",
+          "url": "http://www.opensource.org/licenses/mit-license.php",
+          "spdx": "MIT"
+        },
+        {
+          "name": "W3C license",
+          "url": "https://www.w3.org/Consortium/Legal/copyright-documents-19990405",
+          "spdx": "W3C-19980720"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/org/glassfish/jersey/ext/jersey-entity-filtering/2.47/jersey-entity-filtering-2.47.pom",
+      "metadata_sha256": "0f8057c8b3d19a5a6342a1f5dd503d51ea40039dea7485df8b7f318d0d260d6b",
+      "notice_files": [
+        "licenses/maven/org.glassfish.jersey.ext__jersey-entity-filtering__2.47/META-INF_LICENSE.md",
+        "licenses/maven/org.glassfish.jersey.ext__jersey-entity-filtering__2.47/META-INF_NOTICE.md"
+      ]
+    },
+    {
+      "group": "org.glassfish.jersey.inject",
+      "name": "jersey-hk2",
+      "version": "2.47",
+      "file": "jersey-hk2-2.47.jar",
+      "sha256": "097ef61a93348b74555ab611af2b897debd9c9927e5d4aac5a3b69402bfe998b",
+      "ecosystem": "Maven",
+      "identity": "org.glassfish.jersey.inject:jersey-hk2:2.47",
+      "purl": "pkg:maven/org.glassfish.jersey.inject/jersey-hk2@2.47",
+      "licenses": [
+        {
+          "name": "EPL 2.0",
+          "url": "http://www.eclipse.org/legal/epl-2.0",
+          "spdx": "EPL-2.0"
+        },
+        {
+          "name": "GPL2 w/ CPE",
+          "url": "https://www.gnu.org/software/classpath/license.html",
+          "spdx": "GPL-2.0-only WITH Classpath-exception-2.0"
+        },
+        {
+          "name": "EDL 1.0",
+          "url": "http://www.eclipse.org/org/documents/edl-v10.php",
+          "spdx": "BSD-3-Clause"
+        },
+        {
+          "name": "BSD 2-Clause",
+          "url": "https://opensource.org/licenses/BSD-2-Clause",
+          "spdx": "BSD-2-Clause"
+        },
+        {
+          "name": "Apache License, 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.html",
+          "spdx": "Apache-2.0"
+        },
+        {
+          "name": "Public Domain",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "spdx": "CC0-1.0"
+        },
+        {
+          "name": "Modified BSD",
+          "url": "https://asm.ow2.io/license.html",
+          "spdx": "BSD-3-Clause"
+        },
+        {
+          "name": "jQuery license",
+          "url": "jquery.org/license",
+          "spdx": null
+        },
+        {
+          "name": "MIT license",
+          "url": "http://www.opensource.org/licenses/mit-license.php",
+          "spdx": "MIT"
+        },
+        {
+          "name": "W3C license",
+          "url": "https://www.w3.org/Consortium/Legal/copyright-documents-19990405",
+          "spdx": "W3C-19980720"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/org/glassfish/jersey/inject/jersey-hk2/2.47/jersey-hk2-2.47.pom",
+      "metadata_sha256": "35c27ea8327fe233297ee87efbff18b6d727302482a68a89e9f13ebc2dc37d5b",
+      "notice_files": [
+        "licenses/maven/org.glassfish.jersey.inject__jersey-hk2__2.47/META-INF_LICENSE.md",
+        "licenses/maven/org.glassfish.jersey.inject__jersey-hk2__2.47/META-INF_NOTICE.md"
+      ]
+    },
+    {
+      "group": "org.glassfish.jersey.media",
+      "name": "jersey-media-json-jackson",
+      "version": "2.47",
+      "file": "jersey-media-json-jackson-2.47.jar",
+      "sha256": "50d2aa60c392caf6956f287ad76571c41270e84f1770420497b06aea27a1513c",
+      "ecosystem": "Maven",
+      "identity": "org.glassfish.jersey.media:jersey-media-json-jackson:2.47",
+      "purl": "pkg:maven/org.glassfish.jersey.media/jersey-media-json-jackson@2.47",
+      "licenses": [
+        {
+          "name": "EPL 2.0",
+          "url": "http://www.eclipse.org/legal/epl-2.0",
+          "spdx": "EPL-2.0"
+        },
+        {
+          "name": "The GNU General Public License (GPL), Version 2, With Classpath Exception",
+          "url": "https://www.gnu.org/software/classpath/license.html",
+          "spdx": "GPL-2.0-only WITH Classpath-exception-2.0"
+        },
+        {
+          "name": "Apache License, 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.html",
+          "spdx": "Apache-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/org/glassfish/jersey/media/jersey-media-json-jackson/2.47/jersey-media-json-jackson-2.47.pom",
+      "metadata_sha256": "c559c8c5446b703f138669f4b9a71aa6de8d588a06847ba72c69cd730f0e5840",
+      "notice_files": [
+        "licenses/maven/org.glassfish.jersey.media__jersey-media-json-jackson__2.47/META-INF_LICENSE.md",
+        "licenses/maven/org.glassfish.jersey.media__jersey-media-json-jackson__2.47/META-INF_NOTICE.markdown",
+        "licenses/maven/org.glassfish.jersey.media__jersey-media-json-jackson__2.47/META-INF_NOTICE.md"
+      ]
+    },
+    {
+      "group": "org.javassist",
+      "name": "javassist",
+      "version": "3.30.2-GA",
+      "file": "javassist-3.30.2-GA.jar",
+      "sha256": "eba37290994b5e4868f3af98ff113f6244a6b099385d9ad46881307d3cb01aaf",
+      "ecosystem": "Maven",
+      "identity": "org.javassist:javassist:3.30.2-GA",
+      "purl": "pkg:maven/org.javassist/javassist@3.30.2-GA",
+      "licenses": [
+        {
+          "name": "MPL 1.1",
+          "url": "https://www.mozilla.org/en-US/MPL/1.1/",
+          "spdx": "MPL-1.1"
+        },
+        {
+          "name": "LGPL 2.1",
+          "url": "https://www.gnu.org/licenses/lgpl-2.1.html",
+          "spdx": "LGPL-2.1-only"
+        },
+        {
+          "name": "Apache License 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0",
+          "spdx": "Apache-2.0"
+        }
+      ],
+      "metadata_url": "https://repo.maven.apache.org/maven2/org/javassist/javassist/3.30.2-GA/javassist-3.30.2-GA.pom",
+      "metadata_sha256": "4227851cb70e43f73aced8bffe692de3ae4412c4a62dcdff055e513ee3d801a3",
+      "notice_files": [
+        "licenses/maven/org.javassist__javassist__3.30.2-GA/UPSTREAM-SOURCE-HEADERS.txt"
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "component": "javax.annotation:javax.annotation-api:1.3.2",
+      "license": {
+        "name": "CDDL + GPLv2 with classpath exception",
+        "url": "https://github.com/javaee/javax.annotation/blob/master/LICENSE",
+        "spdx": null
+      }
+    },
+    {
+      "component": "org.glassfish.jersey.connectors:jersey-apache-connector:2.47",
+      "license": {
+        "name": "jQuery license",
+        "url": "jquery.org/license",
+        "spdx": null
+      }
+    },
+    {
+      "component": "org.glassfish.jersey.core:jersey-client:2.47",
+      "license": {
+        "name": "jQuery license",
+        "url": "jquery.org/license",
+        "spdx": null
+      }
+    },
+    {
+      "component": "org.glassfish.jersey.ext:jersey-entity-filtering:2.47",
+      "license": {
+        "name": "jQuery license",
+        "url": "jquery.org/license",
+        "spdx": null
+      }
+    },
+    {
+      "component": "org.glassfish.jersey.inject:jersey-hk2:2.47",
+      "license": {
+        "name": "jQuery license",
+        "url": "jquery.org/license",
+        "spdx": null
+      }
+    }
+  ],
+  "file_sha256": {
+    "licenses/go/github.com_bmatcuk_doublestar_v4_v4.9.1/LICENSE": "2391eb152e1f700051c1618a7aaa7ad86186585190ca9a30e7579c9b9d459332",
+    "licenses/go/github.com_gofrs_flock_v0.10.0/LICENSE": "0e46d33e7c6b9d1f58a6b547ec0a0f6341648ac6686f2e775ea5901977e1beaa",
+    "licenses/go/github.com_oracle_oci-go-sdk_v65_v65.122.0/LICENSE.txt": "d0db4f36cf05a8687e18525db16f178143eee58818d49d99d178c73675eb248a",
+    "licenses/go/github.com_oracle_oci-go-sdk_v65_v65.122.0/NOTICE.txt": "49f452832d8d3cce9465305442782c141ebe1ffdffae7dd43c6034d8a1b21038",
+    "licenses/go/github.com_sony_gobreaker_v2_v2.4.0/LICENSE": "bf90fa34643c84cc710affe629ae194c5fdf1392c3f1496406c68bece41e6160",
+    "licenses/go/github.com_youmark_pkcs8_v0.0.0-20240726163527-a2c0da244d78/LICENSE": "6d13d89b6c33df37f92553cc95cec278d8770ddc78c9de84620cc16dfb48cef6",
+    "licenses/go/golang.org_x_crypto_v0.52.0/LICENSE": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad",
+    "licenses/go/golang.org_x_crypto_v0.52.0/PATENTS": "96f408bfae65bf137fc2525d3ecb030271c50c1e90799f87abf8846d8dd505cc",
+    "licenses/go-toolchain/PATENTS": "96f408bfae65bf137fc2525d3ecb030271c50c1e90799f87abf8846d8dd505cc",
+    "licenses/maven/com.fasterxml.jackson.core__jackson-annotations__2.21/META-INF_LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "licenses/maven/com.fasterxml.jackson.core__jackson-annotations__2.21/META-INF_NOTICE": "612b14bc77c944ce229cbba0d14919162cfea8ed802cbf06a8e865e032d03201",
+    "licenses/maven/com.fasterxml.jackson.core__jackson-core__2.21.7/META-INF_LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "licenses/maven/com.fasterxml.jackson.core__jackson-core__2.21.7/META-INF_NOTICE": "e6aef1c0f4cf5b0f802c16b31fce309b3c3737450b93c40d6291bf6540aae3d1",
+    "licenses/maven/com.fasterxml.jackson.core__jackson-databind__2.21.7/META-INF_LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "licenses/maven/com.fasterxml.jackson.core__jackson-databind__2.21.7/META-INF_NOTICE": "612b14bc77c944ce229cbba0d14919162cfea8ed802cbf06a8e865e032d03201",
+    "licenses/maven/com.fasterxml.jackson.datatype__jackson-datatype-jsr310__2.21.7/META-INF_LICENSE": "66ea9c8987b1674aababbcc24f61c83ab4fb7baf3af1d701caf0a3aaea97fa92",
+    "licenses/maven/com.fasterxml.jackson.datatype__jackson-datatype-jsr310__2.21.7/META-INF_NOTICE": "7347397a0665f6898b32894a1869a514251abef7da7620902b0e57c5026cf1ed",
+    "licenses/maven/com.fasterxml.jackson.module__jackson-module-jaxb-annotations__2.21.7/META-INF_LICENSE": "393c2b465b8d75ad8b5a77214d4b85cfb94ab85e5c3a4ed6df559a1e7c77915a",
+    "licenses/maven/com.fasterxml.jackson.module__jackson-module-jaxb-annotations__2.21.7/META-INF_NOTICE": "a91bdf9a76f27b157f0c4952f66739af7d37a9bab9bca757518777cf8cbeb1c0",
+    "licenses/maven/com.oracle.oci.sdk__oci-java-sdk-batch__3.94.2/LICENSE.txt": "bc7b67356aa19f2ba785d4e60978b55c7cd7b95dc496e168363c4cd1ba703f85",
+    "licenses/maven/com.oracle.oci.sdk__oci-java-sdk-batch__3.94.2/NOTICE.txt": "5c4393cc9b351552cf06629cfa0a8f9ca3b4ab6055e619ff76f79f90d055ee9e",
+    "licenses/maven/com.oracle.oci.sdk__oci-java-sdk-circuitbreaker__3.94.2/LICENSE.txt": "bc7b67356aa19f2ba785d4e60978b55c7cd7b95dc496e168363c4cd1ba703f85",
+    "licenses/maven/com.oracle.oci.sdk__oci-java-sdk-circuitbreaker__3.94.2/NOTICE.txt": "5c4393cc9b351552cf06629cfa0a8f9ca3b4ab6055e619ff76f79f90d055ee9e",
+    "licenses/maven/com.oracle.oci.sdk__oci-java-sdk-common-httpclient-jersey__3.94.2/LICENSE.txt": "bc7b67356aa19f2ba785d4e60978b55c7cd7b95dc496e168363c4cd1ba703f85",
+    "licenses/maven/com.oracle.oci.sdk__oci-java-sdk-common-httpclient-jersey__3.94.2/NOTICE.txt": "5c4393cc9b351552cf06629cfa0a8f9ca3b4ab6055e619ff76f79f90d055ee9e",
+    "licenses/maven/com.oracle.oci.sdk__oci-java-sdk-common-httpclient__3.94.2/LICENSE.txt": "bc7b67356aa19f2ba785d4e60978b55c7cd7b95dc496e168363c4cd1ba703f85",
+    "licenses/maven/com.oracle.oci.sdk__oci-java-sdk-common-httpclient__3.94.2/NOTICE.txt": "5c4393cc9b351552cf06629cfa0a8f9ca3b4ab6055e619ff76f79f90d055ee9e",
+    "licenses/maven/com.oracle.oci.sdk__oci-java-sdk-common__3.94.2/LICENSE.txt": "bc7b67356aa19f2ba785d4e60978b55c7cd7b95dc496e168363c4cd1ba703f85",
+    "licenses/maven/com.oracle.oci.sdk__oci-java-sdk-common__3.94.2/NOTICE.txt": "5c4393cc9b351552cf06629cfa0a8f9ca3b4ab6055e619ff76f79f90d055ee9e",
+    "licenses/maven/com.oracle.oci.sdk__oci-java-sdk-objectstorage-extensions__3.94.2/LICENSE.txt": "bc7b67356aa19f2ba785d4e60978b55c7cd7b95dc496e168363c4cd1ba703f85",
+    "licenses/maven/com.oracle.oci.sdk__oci-java-sdk-objectstorage-extensions__3.94.2/NOTICE.txt": "5c4393cc9b351552cf06629cfa0a8f9ca3b4ab6055e619ff76f79f90d055ee9e",
+    "licenses/maven/com.oracle.oci.sdk__oci-java-sdk-objectstorage-generated__3.94.2/LICENSE.txt": "bc7b67356aa19f2ba785d4e60978b55c7cd7b95dc496e168363c4cd1ba703f85",
+    "licenses/maven/com.oracle.oci.sdk__oci-java-sdk-objectstorage-generated__3.94.2/NOTICE.txt": "5c4393cc9b351552cf06629cfa0a8f9ca3b4ab6055e619ff76f79f90d055ee9e",
+    "licenses/maven/com.oracle.oci.sdk__oci-java-sdk-objectstorage__3.94.2/LICENSE.txt": "bc7b67356aa19f2ba785d4e60978b55c7cd7b95dc496e168363c4cd1ba703f85",
+    "licenses/maven/com.oracle.oci.sdk__oci-java-sdk-objectstorage__3.94.2/NOTICE.txt": "5c4393cc9b351552cf06629cfa0a8f9ca3b4ab6055e619ff76f79f90d055ee9e",
+    "licenses/maven/commons-codec__commons-codec__1.17.1/META-INF_LICENSE.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "licenses/maven/commons-codec__commons-codec__1.17.1/META-INF_NOTICE.txt": "fc5bececcc4708ba23267644c1dbca212cfb015f21713f8080f99e441592d2e2",
+    "licenses/maven/commons-io__commons-io__2.16.1/META-INF_LICENSE.txt": "8c6db340475136df3c1201d458fa5755698eace76e510471ecc9d857d6083dac",
+    "licenses/maven/commons-io__commons-io__2.16.1/META-INF_NOTICE.txt": "67c72e54966f6545bd78b068b6f8ab1cabb5dd040d8a299e5ce00401ebdd030c",
+    "licenses/maven/commons-logging__commons-logging__1.2/META-INF_LICENSE.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "licenses/maven/commons-logging__commons-logging__1.2/META-INF_NOTICE.txt": "785071a94ab6133000164bc6ed8543da88231503768dfeadcc83847af99cf8f8",
+    "licenses/maven/io.github.resilience4j__resilience4j-circuitbreaker__1.7.1/UPSTREAM-SOURCE-HEADERS.txt": "3a962d6fb4b7b907bc1a0aea5c7ae2efa353a26c3d487e7c9d4702db48e7a76b",
+    "licenses/maven/io.github.resilience4j__resilience4j-core__1.7.1/UPSTREAM-SOURCE-HEADERS.txt": "6ffa8440e65bf36436caec13c4c810f556c0ca1bd88e43a96da511238d68c413",
+    "licenses/maven/io.vavr__vavr-match__0.10.2/UPSTREAM-SOURCE-HEADERS.txt": "56322b37fc67676a5a32b8cfb2966913228f5a9479feb1394edf841dcda18021",
+    "licenses/maven/io.vavr__vavr__0.10.2/UPSTREAM-SOURCE-HEADERS.txt": "b78fd493c9176a850b82c7a02ad0a5b7ccdba288fafdf6f7d04f5ad9bd9f6d95",
+    "licenses/maven/jakarta.annotation__jakarta.annotation-api__2.1.1/META-INF_LICENSE.md": "6e1f002892b81cbe0647019b150c8a056efc1add565671a4f8af629b6cd2cc7b",
+    "licenses/maven/jakarta.annotation__jakarta.annotation-api__2.1.1/META-INF_NOTICE.md": "3852834ebb4c2e04ecc18c9d099a05eab72cbd6edf35fb191390be6306019b4c",
+    "licenses/maven/jakarta.ws.rs__jakarta.ws.rs-api__2.1.6/META-INF_LICENSE.md": "6e1f002892b81cbe0647019b150c8a056efc1add565671a4f8af629b6cd2cc7b",
+    "licenses/maven/jakarta.ws.rs__jakarta.ws.rs-api__2.1.6/META-INF_NOTICE.md": "6650d26fa49bc9e9c2789c5458cd8264bf06f311d852290d79dfa6732cb71668",
+    "licenses/maven/javax.annotation__javax.annotation-api__1.3.2/META-INF_LICENSE.txt": "a4c80869daf4350b6773bd5e6ee1d0a6cc52b63db3a3d2dc20961b0cdd272a5c",
+    "licenses/maven/javax.xml.bind__jaxb-api__2.2.12/UPSTREAM-SOURCE-HEADERS.txt": "2cef565234f36d292990b079171234ba316d7de716a28a9448c4faad4f5b3f23",
+    "licenses/maven/org.apache.commons__commons-compress__1.27.1/META-INF_LICENSE.txt": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "licenses/maven/org.apache.commons__commons-compress__1.27.1/META-INF_NOTICE.txt": "28a309fd415da6e802ecf85061a451f7ac4353f3610f2982f7af29e9d1529289",
+    "licenses/maven/org.apache.commons__commons-lang3__3.18.0/META-INF_LICENSE.txt": "b1d2870f1a00e4d7f56576e5f0870cba109e041f8af66866cf5b499478e654e7",
+    "licenses/maven/org.apache.commons__commons-lang3__3.18.0/META-INF_NOTICE.txt": "64bc8696af3f6c770521412b85d3a733fa44b2ef5b0f4bd739e0c4d02eca492a",
+    "licenses/maven/org.apache.httpcomponents__httpclient__4.5.14/META-INF_LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "licenses/maven/org.apache.httpcomponents__httpclient__4.5.14/META-INF_NOTICE": "f5783fbb52e5fcfb26b6916ce3bb9c717d22759b030cee6deaa03145f1f8d819",
+    "licenses/maven/org.apache.httpcomponents__httpcore__4.4.16/META-INF_LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "licenses/maven/org.apache.httpcomponents__httpcore__4.4.16/META-INF_NOTICE": "a8ff0d486f1bdd29331e0e244f96245354779ef818ec25ecd60545ad335b68da",
+    "licenses/maven/org.glassfish.hk2.external__aopalliance-repackaged__2.6.1/META-INF_LICENSE.md": "8f7ae33adf6bfb459833618ae0aef4b860cc4d03888952f1d72b435334ae1f8d",
+    "licenses/maven/org.glassfish.hk2.external__aopalliance-repackaged__2.6.1/META-INF_NOTICE.md": "9eedd03ff6ccc7c63086dd621ede7fc970bffb0be845c28987642d9fb0e10d18",
+    "licenses/maven/org.glassfish.hk2.external__jakarta.inject__2.6.1/META-INF_LICENSE.md": "8f7ae33adf6bfb459833618ae0aef4b860cc4d03888952f1d72b435334ae1f8d",
+    "licenses/maven/org.glassfish.hk2.external__jakarta.inject__2.6.1/META-INF_NOTICE.md": "9eedd03ff6ccc7c63086dd621ede7fc970bffb0be845c28987642d9fb0e10d18",
+    "licenses/maven/org.glassfish.hk2__hk2-api__2.6.1/META-INF_LICENSE.md": "8f7ae33adf6bfb459833618ae0aef4b860cc4d03888952f1d72b435334ae1f8d",
+    "licenses/maven/org.glassfish.hk2__hk2-api__2.6.1/META-INF_NOTICE.md": "9eedd03ff6ccc7c63086dd621ede7fc970bffb0be845c28987642d9fb0e10d18",
+    "licenses/maven/org.glassfish.hk2__hk2-locator__2.6.1/META-INF_LICENSE.md": "8f7ae33adf6bfb459833618ae0aef4b860cc4d03888952f1d72b435334ae1f8d",
+    "licenses/maven/org.glassfish.hk2__hk2-locator__2.6.1/META-INF_NOTICE.md": "9eedd03ff6ccc7c63086dd621ede7fc970bffb0be845c28987642d9fb0e10d18",
+    "licenses/maven/org.glassfish.hk2__hk2-utils__2.6.1/META-INF_LICENSE.md": "8f7ae33adf6bfb459833618ae0aef4b860cc4d03888952f1d72b435334ae1f8d",
+    "licenses/maven/org.glassfish.hk2__hk2-utils__2.6.1/META-INF_NOTICE.md": "9eedd03ff6ccc7c63086dd621ede7fc970bffb0be845c28987642d9fb0e10d18",
+    "licenses/maven/org.glassfish.hk2__osgi-resource-locator__1.0.3/UPSTREAM-SOURCE-HEADERS.txt": "c2d137c0b9d2ead22feefff20eac5dde00e367f3723c05ce95065d91fe35c177",
+    "licenses/maven/org.glassfish.jersey.connectors__jersey-apache-connector__2.47/META-INF_LICENSE.md": "3b6f2a5d22e00be63fbd8c241291cbd00daf803028451c50cf1bd039a9e54272",
+    "licenses/maven/org.glassfish.jersey.connectors__jersey-apache-connector__2.47/META-INF_NOTICE.md": "d9ef2b9fe370b30f0285f599987a0a059e892f7e21b84f361a30fe92285053f0",
+    "licenses/maven/org.glassfish.jersey.core__jersey-client__2.47/META-INF_LICENSE.md": "3b6f2a5d22e00be63fbd8c241291cbd00daf803028451c50cf1bd039a9e54272",
+    "licenses/maven/org.glassfish.jersey.core__jersey-client__2.47/META-INF_NOTICE.md": "d9ef2b9fe370b30f0285f599987a0a059e892f7e21b84f361a30fe92285053f0",
+    "licenses/maven/org.glassfish.jersey.core__jersey-common__2.47/META-INF_LICENSE.md": "3b6f2a5d22e00be63fbd8c241291cbd00daf803028451c50cf1bd039a9e54272",
+    "licenses/maven/org.glassfish.jersey.core__jersey-common__2.47/META-INF_NOTICE.markdown": "4526bc80d89d6fc7141376a7771f68fc2b274a38f7ce7778c06f98a4ac59c612",
+    "licenses/maven/org.glassfish.jersey.core__jersey-common__2.47/META-INF_NOTICE.md": "d9ef2b9fe370b30f0285f599987a0a059e892f7e21b84f361a30fe92285053f0",
+    "licenses/maven/org.glassfish.jersey.ext__jersey-entity-filtering__2.47/META-INF_LICENSE.md": "3b6f2a5d22e00be63fbd8c241291cbd00daf803028451c50cf1bd039a9e54272",
+    "licenses/maven/org.glassfish.jersey.ext__jersey-entity-filtering__2.47/META-INF_NOTICE.md": "d9ef2b9fe370b30f0285f599987a0a059e892f7e21b84f361a30fe92285053f0",
+    "licenses/maven/org.glassfish.jersey.inject__jersey-hk2__2.47/META-INF_LICENSE.md": "3b6f2a5d22e00be63fbd8c241291cbd00daf803028451c50cf1bd039a9e54272",
+    "licenses/maven/org.glassfish.jersey.inject__jersey-hk2__2.47/META-INF_NOTICE.md": "d9ef2b9fe370b30f0285f599987a0a059e892f7e21b84f361a30fe92285053f0",
+    "licenses/maven/org.glassfish.jersey.media__jersey-media-json-jackson__2.47/META-INF_LICENSE.md": "3b6f2a5d22e00be63fbd8c241291cbd00daf803028451c50cf1bd039a9e54272",
+    "licenses/maven/org.glassfish.jersey.media__jersey-media-json-jackson__2.47/META-INF_NOTICE.markdown": "6ef5d11c93cd037ddcb527e9385effb912d6b6e6de77b3b12d3d4de0cc56c9c5",
+    "licenses/maven/org.glassfish.jersey.media__jersey-media-json-jackson__2.47/META-INF_NOTICE.md": "d9ef2b9fe370b30f0285f599987a0a059e892f7e21b84f361a30fe92285053f0",
+    "licenses/maven/org.javassist__javassist__3.30.2-GA/UPSTREAM-SOURCE-HEADERS.txt": "a7e067375087bc2c985505f2cd6fbb43c773b2580ec0f8af0518e0d83ab4a5dc",
+    "licenses/texts/Apache-2.0.txt": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff",
+    "licenses/texts/BSD-2-Clause.txt": "f32fb3b417a194167cfad068223fc975ba96c5960513a10f66a3c28720aec1df",
+    "licenses/texts/BSD-3-Clause.txt": "5a93d5831e1297ab10fe643e1a631e83be392896da14ee2951285a79012df69d",
+    "licenses/texts/CC0-1.0.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "licenses/texts/CDDL-1.1.txt": "b5bbb5ac38b5cb76862a7f410ca567e4b32d7c22f22622ebff10ba434827bb78",
+    "licenses/texts/Classpath-exception-2.0.txt": "f36ecd7d28dc3c49854d3908a3824696972aed34f5ffe426174f35fb03c5f194",
+    "licenses/texts/EPL-2.0.txt": "61616a4066701bc7888ad910de1633dbc55eb4d4d30d930feef55afb9492e33c",
+    "licenses/texts/GPL-2.0-only.txt": "aaf135472f81c5b4a0dca9367e5bb5e9750032b5bebe5442b36e4c0a47430df3",
+    "licenses/texts/LGPL-2.1-only.txt": "5749785c8bdefafcb5d798270ed0a967036fe2ca63dcedade1627565dfef81d2",
+    "licenses/texts/MIT.txt": "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5",
+    "licenses/texts/MPL-1.1.txt": "6214f8b1300bb9f37b16ebc146f8f61af0187e0025042ff95c8b3030744a8795",
+    "licenses/texts/UPL-1.0.txt": "2f81e75033a0c872ab9725b36081e363f0c9e6c45585c35930edb66043fdc576",
+    "licenses/texts/W3C-19980720.txt": "8b3984236d53eda13af7f1b01078b33e4390608523865aa1ddbc4083e6492c95"
+  }
+}

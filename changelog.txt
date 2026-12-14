@@ -1,0 +1,21 @@
+0.2.0-rc.1 (candidate, not production qualified)
+- Standalone release preparation: packaged license/notice inventory, dependency locks,
+  archive integrity checks, SBOM/agent release bundles and isolated cloud contract tests.
+- Align Jackson dependencies to 2.21.7 and Commons Lang to 3.18.0 for reviewed
+  runtime vulnerability fixes; retain original upstream attributions.
+- Correct authentication examples to oci.auth.type and add maintainer release guidance.
+- Read-only remote runtime validation, durable attempt/submission journal and conservative cancellation reconciliation.
+- Structured failure metadata and opt-in agent command/staging deadlines with schema-2 rejection by legacy agents.
+- Embedded plugin/agent version and capability metadata with release verification gates.
+
+nf-oracle changelog
+===================
+
+0.1.0 - 18 Aug 2026
+- Initial experimental OCI Batch and Object Storage MVP.
+- Produce plugin archives without duplicate manifest entries.
+- Load the OCI SDK HTTP provider through the production plugin classloader.
+- Supply the configured OCI region to Batch resource-principal agent tasks.
+- Add a fixed CA trust bundle to prepared nf-core agent images.
+- Stage directory outputs recursively and publish Object Storage directory markers.
+- Release shared admission reservations for request-validation failures before OCI submission; retain uncertain allocations after an attempted submit.

@@ -1,0 +1,61 @@
+name: Build standalone nf-oracle
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  plugin:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      matrix:
+        nextflow: ['26.07.0-edge', '26.10.8']
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6
+        with:
+          distribution: temurin
+          java-version: '25'
+      - run: |
+          source ci/release_env.sh
+          ./gradlew test --no-daemon -PnextflowVersion=${{ matrix.nextflow }}
+      - if: matrix.nextflow == '26.07.0-edge'
+        run: |
+          source ci/release_env.sh
+          ./gradlew verifyPluginPackage --no-daemon
+          python3 -m unittest discover -s ci -p 'test_*.py'
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: nf-oracle-plugin-${{ matrix.nextflow }}
+          path: |
+            build/distributions/*.zip
+            build/reports/tests/test/
+  agent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7
+        with:
+          go-version: '1.27.5'
+      - working-directory: agent
+        run: |
+          go test -race ./...
+          go vet ./...
+          CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -trimpath -ldflags "-s -w -X main.version=$(cat ../VERSION)" -o build/nxf-oci-agent-linux-amd64 ./cmd/nxf-oci-agent
+          CGO_ENABLED=0 GOOS=linux GOARCH=arm64 go build -trimpath -ldflags "-s -w -X main.version=$(cat ../VERSION)" -o build/nxf-oci-agent-linux-arm64 ./cmd/nxf-oci-agent
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: nxf-oci-agent-linux
+          if-no-files-found: error
+          path: |
+            agent/build/nxf-oci-agent-linux-*
+            COPYING
+            NOTICE
+            THIRD_PARTY_NOTICES.md
+            licenses/
+            runtime-release.json
+            AGENT_INSTALL.md

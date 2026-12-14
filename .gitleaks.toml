@@ -1,0 +1,6 @@
+title = "nf-oracle source secret scan"
+[extend]
+useDefault = true
+[[allowlists]]
+description = "Generated build outputs and private local release evidence"
+paths = ['''(^|/)\.release-work/''', '''(^|/)\.gradle/''', '''(^|/)build/''', '''(^|/)\.git/''']

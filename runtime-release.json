@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "plugin_version": "0.2.0-rc.1",
+  "agent_version": "0.2.0-rc.1",
+  "nextflow_version": "26.07.0-edge",
+  "java_min": 25,
+  "go_build_min": "1.25.0",
+  "oci_java_sdk": "3.94.2",
+  "manifest_schema": 1,
+  "completion_schema": 1,
+  "admission_protocol": 1,
+  "features": [
+    "shared-admission-v1",
+    "submission-journal-v1",
+    "remote-contract-v1",
+    "structured-failure-v1",
+    "agent-command-deadline-v1"
+  ],
+  "qualified": false,
+  "qualification_note": "Release candidate. Stable Nextflow compatibility, independent security review, cloud failure/recovery and load qualification must pass before production promotion.",
+  "manifest_schemas": [
+    1,
+    2
+  ],
+  "completion_schemas": [
+    1
+  ],
+  "go_release_build": "1.27.5"
+}

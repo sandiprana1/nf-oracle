@@ -1,0 +1,15 @@
+/.gradle/
+/build/
+/agent/build/
+/agent/nxf-oci-agent
+/.nextflow*/
+/work/
+*.log
+.DS_Store
+.env
+.env.*
+/.release-work/
+__pycache__/
+*.pyc
+
+/output/

@@ -1,0 +1,10 @@
+nf-oracle
+
+This distribution includes source files carrying existing Nextflow/Seqera Labs
+copyright and attribution notices. Those notices are retained in the source.
+Changes to the extracted plugin and its release tooling are described in the
+changelog and source history. No upstream endorsement is implied.
+
+Third-party library notices and declared license information are retained in
+THIRD_PARTY_NOTICES.md and licenses/. The plugin's Apache-2.0 license does not
+replace the licenses of those components.

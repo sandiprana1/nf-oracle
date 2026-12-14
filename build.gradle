@@ -1,0 +1,128 @@
+plugins {
+    id 'io.nextflow.nextflow-plugin' version '1.0.0-beta.14'
+}
+
+group = 'io.nextflow'
+version = file('VERSION').text.trim()
+def targetNextflow = providers.gradleProperty('nextflowVersion').get()
+
+repositories {
+    mavenCentral()
+    maven { url = uri('https://s3-eu-west-1.amazonaws.com/maven.seqera.io/releases') }
+    maven { url = uri('https://s3-eu-west-1.amazonaws.com/maven.seqera.io/snapshots') }
+}
+
+nextflowPlugin {
+    nextflowVersion = targetNextflow
+    provider = 'Oracle'
+    description = 'OCI Batch execution and native OCI Object Storage paths for Nextflow'
+    className = 'nextflow.cloud.oracle.OraclePlugin'
+    extensionPoints = [
+        'nextflow.cloud.oracle.batch.OciBatchExecutor',
+        'nextflow.cloud.oracle.config.OciConfig',
+        'nextflow.cloud.oracle.nio.OciPathFactory',
+        'nextflow.cloud.oracle.nio.OciPathSerializer'
+    ]
+}
+
+java { toolchain { languageVersion = JavaLanguageVersion.of(25) } }
+// Java/Groovy types refer to each other: Gradle's Groovy source set jointly
+// compiles .java and .groovy files under src/main/groovy.
+
+def ociSdkVersion = '3.94.2'
+dependencies {
+    // Reviewed security patches; OCI SDK public APIs remain at the tested baseline.
+    implementation platform('com.fasterxml.jackson:jackson-bom:2.21.7')
+    constraints {
+        implementation('org.apache.commons:commons-lang3:3.18.0') {
+            because 'Address runtime dependency advisory GHSA-j288-q9x7-2f5v'
+        }
+    }
+    compileOnly 'org.slf4j:slf4j-api:2.0.17'
+    compileOnly 'org.pf4j:pf4j:3.14.1'
+    implementation "com.oracle.oci.sdk:oci-java-sdk-common:${ociSdkVersion}"
+    implementation "com.oracle.oci.sdk:oci-java-sdk-common-httpclient-jersey:${ociSdkVersion}"
+    implementation "com.oracle.oci.sdk:oci-java-sdk-batch:${ociSdkVersion}"
+    implementation "com.oracle.oci.sdk:oci-java-sdk-objectstorage:${ociSdkVersion}"
+    implementation 'org.apache.commons:commons-compress:1.27.1'
+    testImplementation 'org.apache.groovy:groovy:4.0.33'
+    testImplementation 'org.apache.groovy:groovy-nio:4.0.33'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+configurations { runtimeClasspath.exclude group: 'org.slf4j', module: 'slf4j-api' }
+
+tasks.named('test') {
+    useJUnitPlatform()
+    exclude '**/integration/**'
+}
+
+tasks.register('integrationTest', Test) {
+    description = 'Explicit opt-in Object Storage integration test (creates/deletes one test object)'
+    group = 'verification'
+    testClassesDirs = sourceSets.test.output.classesDirs
+    classpath = sourceSets.test.runtimeClasspath
+    include '**/integration/**'
+    useJUnitPlatform()
+    doFirst {
+        if (!System.getenv('NF_OCI_TEST_REGION') || !System.getenv('NF_OCI_TEST_BUCKET'))
+            throw new GradleException('Set NF_OCI_TEST_REGION and NF_OCI_TEST_BUCKET explicitly; use a dedicated test bucket')
+    }
+}
+
+tasks.named('processResources') {
+    from(['COPYING', 'NOTICE', 'THIRD_PARTY_NOTICES.md']) { into 'META-INF' }
+    from('licenses') { into 'META-INF/licenses' }
+    from('runtime-release.json') {
+        into 'META-INF'
+        rename { 'nf-oracle-capabilities.json' }
+    }
+}
+
+tasks.register('verifyPluginPackage', Exec) {
+    group = 'verification'
+    description = 'Checks plugin metadata, extension discovery, paths and dependency isolation'
+    dependsOn 'assemble', 'verifyLicenses'
+    commandLine 'python3', 'ci/verify_package.py', "build/distributions/nf-oracle-${project.version}.zip"
+}
+
+def goCommand = providers.gradleProperty('goCommand').orElse('go')
+tasks.register('agentTest', Exec) {
+    group = 'verification'
+    description = 'Tests the optional Go agent source; Go is not required for JVM tests/assembly'
+    workingDir 'agent'
+    commandLine goCommand.get(), 'test', './...'
+}
+tasks.register('agentBuild', Exec) {
+    group = 'build'
+    workingDir 'agent'
+    doFirst { file('agent/build').mkdirs() }
+    commandLine goCommand.get(), 'build', '-trimpath', '-ldflags', "-s -w -X main.version=${project.version}", '-o', 'build/nxf-oci-agent', './cmd/nxf-oci-agent'
+}
+
+// Machine-readable dependency evidence for licensing, SBOM and vulnerability checks.
+tasks.register('releaseDependencies') {
+    group = 'verification'
+    description = 'Exports resolved runtime dependency coordinates and SHA-256 hashes'
+    doLast {
+        def artifacts = configurations.runtimeClasspath.resolvedConfiguration.resolvedArtifacts.collect { artifact ->
+            def id = artifact.moduleVersion.id
+            [group: id.group, name: id.name, version: id.version,
+             file: artifact.file.name, sha256: java.security.MessageDigest.getInstance('SHA-256').digest(artifact.file.bytes).encodeHex().toString()]
+        }.sort { a, b -> "${a.group}:${a.name}" <=> "${b.group}:${b.name}" }
+        def target = layout.buildDirectory.file('release-evidence/runtime-dependencies.json').get().asFile
+        target.parentFile.mkdirs()
+        target.text = groovy.json.JsonOutput.prettyPrint(groovy.json.JsonOutput.toJson([schema_version: 1, dependencies: artifacts])) + '\n'
+    }
+}
+
+// Lock each tested Nextflow baseline independently; no silent dependency drift.
+dependencyLocking {
+    lockAllConfigurations()
+    lockFile = file("gradle/locks/${targetNextflow}.lockfile")
+}
+
+tasks.register('verifyLicenses', Exec) {
+    group = 'verification'
+    dependsOn 'releaseDependencies'
+    commandLine 'python3', 'ci/check_licenses.py'
+}

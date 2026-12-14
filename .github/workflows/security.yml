@@ -1,0 +1,38 @@
+name: Standalone release security checks
+on:
+  workflow_dispatch:
+  push:
+    tags: ['v*']
+permissions:
+  contents: read
+jobs:
+  security:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880
+        with:
+          distribution: temurin
+          java-version: '25'
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5
+        with:
+          go-version: '1.27.5'
+      - run: |
+          source ci/release_env.sh
+          ./gradlew test verifyPluginPackage --no-daemon
+          (cd agent && go test -race ./... && go vet ./...)
+          (cd agent && CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -trimpath -ldflags "-s -w -X main.version=$(cat ../VERSION)" -o build/nxf-oci-agent-linux-amd64 ./cmd/nxf-oci-agent)
+          (cd agent && CGO_ENABLED=0 GOOS=linux GOARCH=arm64 go build -trimpath -ldflags "-s -w -X main.version=$(cat ../VERSION)" -o build/nxf-oci-agent-linux-arm64 ./cmd/nxf-oci-agent)
+          bash ci/security_checks.sh
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        if: always()
+        with:
+          name: nf-oracle-release-security-evidence
+          path: |
+            build/release/
+            .release-work/evidence/secret-scan.json
+            .release-work/evidence/jvm-vulnerabilities.json
+            .release-work/evidence/go-vulnerabilities-linux-amd64.jsonstream
